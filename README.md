@@ -18,6 +18,17 @@
 - 🔐 **금융 앱의 까다로운 곳** — 주문·이체 상태 전이, 인증·보안 SDK 경계, 예외 화면
 - 🧬 **레거시 전환** — Objective-C · UIKit 앱을 멈추지 않고 SwiftUI 로
 - 🤖 **AI 에이전트** — 역할을 나누고 검수를 붙인 자동화를 직접 만들어 매일 돌립니다
+- 🎮 **3D** — Blender 를 코드로 다뤄 애니메이션을 만들고, Godot 로 게임을 만듭니다
+
+#### 🧪 iOS 밖에서 만드는 것
+
+새 기술은 실제로 돌아가는 결과물을 만들며 익힙니다. 아래는 비공개로 운영 중이며 면접에서 시연할 수 있습니다.
+
+| 프로젝트 | 무엇을 | 기술 |
+|---|---|---|
+| **블로그 자동화** | 주제 조사 → 1차 출처 사실 확인 → 원고 → 독립 검수 → 이미지 → 발행 → SNS 홍보까지 에이전트 5개가 나눠 맡아 매일 운영. 검수 담당은 근거 없는 숫자가 있으면 발행을 멈춤 | Claude Code 에이전트·스킬 · Node.js · 브라우저 자동화 |
+| **3D 애니메이션 영상** | 고양이 주인공 단편을 코드로 제작. 발 디딤을 미리 계산해 미끄러지지 않는 걷기, 관절별 연기, 프레임별 겹침 검사, 씬 단위 렌더 파이프라인, 로컬 음성 합성 | Blender Python(bpy) · MCP · Chatterbox TTS · ffmpeg |
+| **3D 인디 게임** | 무기 강화 상점 게임. 게임 루프·강화 확률·상점 UI·셰이더 | Godot 4 · GDScript · GDShader |
 
 #### 🏦 일해 온 도메인
 
@@ -36,4 +47,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-355570?style=flat-square&logo=godotengine&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
