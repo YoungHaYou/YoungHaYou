@@ -9,6 +9,7 @@
 | [**swift-coalescing-stream**](https://github.com/YoungHaYou/swift-coalescing-stream) | 초당 수백 건의 실시간 데이터를 SwiftUI 로 그릴 때 쓰는 `AsyncSequence` 도구 — 묶어 보내기, 백오프·지터 재연결, 지난 값 버리기. Swift 6, 의존성 없음 |
 | [**ios-agent-kit**](https://github.com/YoungHaYou/ios-agent-kit) | iOS 팀을 위한 Claude Code 플러그인 — 코드에서 화면 명세 뽑기, 독립 검수 에이전트, iOS·Android 동작 차이, Swift 6 동시성 리뷰 |
 | [**tuist-layer-rules**](https://github.com/YoungHaYou/tuist-layer-rules) | 모듈 의존 규칙을 빌드가 지키게 하는 Tuist 템플릿 — 어기면 `error: 레이어 규칙 위반` |
+| [**ios-tech-radar**](https://github.com/YoungHaYou/ios-tech-radar) | 새 iOS·Swift 기술을 "실무에서 언제 쓰나" 기준으로 정리하고 직접 써 보며 익히는 기록 — WWDC26, Swift 6.3·6.4 |
 | [**tca-order-state-machine**](https://github.com/YoungHaYou/tca-order-state-machine) | 증권 주문 화면을 TCA 상태 기계로 — 연타·늦은 응답·전송 중 취소를 테스트로 고정 |
 
 #### 💡 주로 하는 일
